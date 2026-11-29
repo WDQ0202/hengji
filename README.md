@@ -9,6 +9,8 @@
   <img src="docs/截图/07-stats.png" width="235" alt="数据页">
   <img src="docs/截图/09-me.png" width="235" alt="我的">
 </p>
+> 不想编译？直接下载 [Releases](https://github.com/WDQ0202/hengji/releases) 里的 APK（release 签名，装完即用）。
+
 
 ## 它解决什么
 
